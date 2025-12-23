@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TranslatorResource - English to Darija</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <button id="logoutBtn" class="logout-btn">Deconnexion</button>
+    </div>
+
+    <header>
+      <h1>TranslatorResource</h1>
+      <h4> English to Moroccan Darija Translation </h4>
+    </header>
+
+    <section id="authSection" class="auth-card">
+      <h2>Connexion</h2>
+      <form id="loginForm" autocomplete="on">
+        <label for="login">Email</label>
+        <input id="login" name="login" type="text" placeholder="Entrez votre email" required />
+
+        <label for="password">Mot de passe</label>
+        <input id="password" name="password" type="password" placeholder="Votre mot de passe" required />
+
+        <button type="submit" id="loginBtn" class="primary">Se connecter</button>
+        <p id="feedback" class="feedback"></p>
+      </form>
+    </section>
+
+    <main id="appSection" class="translation-card hidden">
+      <div class="input-section">
+        <div class="label-row">
+          <label for="inputText" class="section-title">Enter your English Text</label>
+          <div class="stt-actions" aria-label="Speech-to-text controls">
+            <button id="btnSpeak" class="icon-btn mic-btn" type="button" aria-label="Speak (English)" title="Speak (English)">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3zm-7-3a1 1 0 0 0-2 0 9 9 0 0 0 8 8.94V22a1 1 0 0 0 2 0v-2.06A9 9 0 0 0 19 11a1 1 0 0 0-2 0 7 7 0 0 1-14 0z" />
+              </svg>
+            </button>
+            <button id="btnVoiceToVoice" class="icon-btn v2v-btn" type="button" aria-label="Voice to voice" title="Voice to voice">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M7.5 8.5a1 1 0 0 1 2 0v7a1 1 0 1 1-2 0v-7Zm4-2a1 1 0 0 1 2 0v11a1 1 0 0 1-2 0v-11Zm4 3a1 1 0 0 1 2 0v5a1 1 0 1 1-2 0v-5Z" />
+              </svg>
+            </button>
+            <button id="btnStopSpeak" class="icon-btn stop-btn" type="button" aria-label="Stop listening" title="Stop listening">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <rect x="8" y="8" width="8" height="8" rx="2" ry="2" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <textarea
+          id="inputText"
+          placeholder="Type your English text here..."
+          rows="6"
+          aria-label="English text input"
+        ></textarea>
+        <p id="sttFeedback" class="stt-feedback" aria-live="polite"></p>
+        <p id="v2vFeedback" class="v2v-feedback" aria-live="polite"></p>
+      </div>
+
+      <button id="translateBtn" class="translate-btn">
+        Translate to Moroccan Darija
+      </button>
+
+      <!-- Error -->
+      <div id="error" class="error-message"></div>
+
+      <!-- Result -->
+      <div class="results-section">
+        <div class="results-header">
+          <h3>Translation Result</h3>
+          <div class="tts-actions" aria-label="Text-to-speech controls">
+            <button id="btnReadAloud" class="icon-btn" type="button" aria-label="Read aloud">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path
+                  d="M4 9v6h4l5 4V5L8 9H4zm11.5 3c0-1.77-.77-3.34-2-4.44v8.88c1.23-1.1 2-2.67 2-4.44zm-2-9.45v2.17c2.89 1.09 5 3.94 5 7.28s-2.11 6.19-5 7.28v2.17c4.01-1.2 7-4.95 7-9.45s-2.99-8.25-7-9.45z"
+                />
+              </svg>
+            </button>
+            <button id="btnStopRead" class="icon-btn" type="button" aria-label="Stop reading">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <rect x="6" y="6" width="12" height="12" rx="2" ry="2" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div id="output" class="result-text darija-text"></div>
+        <p id="ttsFeedback" class="tts-feedback hidden" aria-live="polite"></p>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>

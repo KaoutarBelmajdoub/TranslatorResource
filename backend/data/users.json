@@ -1,0 +1,23 @@
+[
+  {
+    "id": "u1",
+    "username": "kaoutar",
+    "email": "kaoutar@gmail.com",
+    "passwordHash": "$2b$10$L8sTxL.Qh8lxVlNAyaReVO14WZXr.mlfZW2tledRYFFPq4GJs3i7e",
+    "isActive": true
+  },
+  {
+    "id": "u2",
+    "username": "loubna",
+    "email": "loubna@gmail.com",
+    "passwordHash": "$2b$10$L8sTxL.Qh8lxVlNAyaReVO14WZXr.mlfZW2tledRYFFPq4GJs3i7e",
+    "isActive": true
+  },
+  {
+    "id": "u3",
+    "username": "hafsa",
+    "email": "hafsa@gmail.com",
+    "passwordHash": "$2b$10$L8sTxL.Qh8lxVlNAyaReVO14WZXr.mlfZW2tledRYFFPq4GJs3i7e",
+    "isActive": true
+  }
+]

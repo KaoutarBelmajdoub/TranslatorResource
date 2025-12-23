@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connexion | TranslatorResource</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="hero">
+      <h1>TranslatorResource</h1>
+    </div>
+
+    <div class="card">
+      <h2>Connexion</h2>
+      <form id="loginForm" autocomplete="on">
+        <label for="login">Email</label>
+        <input id="login" name="login" type="text" placeholder="Entrez votre email" required />
+
+        <label for="password">Mot de passe</label>
+        <input id="password" name="password" type="password" placeholder="Votre mot de passe" required />
+
+        <div class="actions">
+          <button type="submit" id="loginBtn" class="primary">Se connecter</button>
+        </div>
+
+        <p id="feedback" class="feedback"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
